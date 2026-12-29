@@ -44,5 +44,7 @@ searchForm.addEventListener('submit', (event) => {
         createGallery(data.hits);
     }).catch(() => {
         errorMessage();
-    }).finally(hideLoader);
+    }).finally(() => {
+        hideLoader();
+    });
 })
