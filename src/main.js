@@ -38,6 +38,7 @@ searchForm.addEventListener('submit', (event) => {
     getImagesByQuery(query).then((data) => {
         if (data.hits.length === 0) {
             errorMessage();
+            return
         }
 
         createGallery(data.hits);

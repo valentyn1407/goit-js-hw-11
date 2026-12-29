@@ -13,7 +13,7 @@ const lightbox = GLightbox({
 export const createGallery = (images) => {
     const markup = images.map(({ webformatURL, largeImageURL, tags, likes, views, comments, downloads }) =>
         `<li class="gallery-item">
-            <a href="${largeImageURL}" class="glightbox">
+            <a href="${largeImageURL}" class="glightbox" data-description="${tags}">
                 <img src="${webformatURL}" alt="${tags}" />
             </a>
 
